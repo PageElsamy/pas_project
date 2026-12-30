@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'cari_slot_screen.dart';
 import 'login_screen.dart';
 
 class Jadwal {
@@ -194,7 +195,18 @@ class _DashboardScreenState extends State<DashboardScreen> {
                       children: [
                         for (final nama in _menu[widget.peran]!)
                           OutlinedButton(
-                            onPressed: () => _belumDibuat(nama),
+                            onPressed: () {
+                              if (nama == 'Cari Slot') {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (_) => const CariSlotScreen(),
+                                  ),
+                                );
+                              } else {
+                                _belumDibuat(nama);
+                              }
+                            },
                             child: Text(nama),
                           ),
                       ],
