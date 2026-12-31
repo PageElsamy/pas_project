@@ -187,8 +187,8 @@ values
 -- table jadwal
 insert into jadwal (matakuliah_id, dosen_id, ruangan_id, kampus_id, hari, jam_mulai, jam_selesai)
 values
-(1, 1, 1, 1, 1, '08:00', '10:30'),
-(2, 1, 2, 2, 1, '13:00', '15:30'),
+(1, 1, 1, 1, 1, '13:00', '15:30'),
+(2, 1, 2, 2, 3, '08:00', '10:30'),
 (2, 1, 1, 1, 3, '08:00', '10:30');
 -- table kalender akademik
 insert into kalender_akademik(judul, jenis, mulai, selesai)
